@@ -1,4 +1,5 @@
 using CollateralCoverage;
+using Xunit;
 
 namespace CollateralCoverage.Tests;
 
