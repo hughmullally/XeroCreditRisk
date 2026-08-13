@@ -1,5 +1,9 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/XeroExtension.Web/XeroExtension.Web.csproj" />
+    <Project Path="src/CollateralCoverage/CollateralCoverage.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CollateralCoverage.Tests/CollateralCoverage.Tests.csproj" />
   </Folder>
 </Solution>
